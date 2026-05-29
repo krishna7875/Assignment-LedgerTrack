@@ -1,0 +1,45 @@
+/* ==========================================================================
+   LedgerTrack Custom Styling Overrides
+   ========================================================================== */
+
+/* Layout & General overrides */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Sidebar branding logo styling adjustments */
+.brand-link {
+    font-weight: 600 !important;
+}
+
+.brand-link i {
+    opacity: 0.9;
+}
+
+/* Rounded Profile Dropdown Image */
+.user-menu .user-image {
+    width: 2.1rem;
+    height: 2.1rem;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Soft transition effects on interactive items */
+.nav-link {
+    transition: background-color 0.15s ease-in-out, color 0.15s ease-in-out;
+}
+
+.btn {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Styled card adjustments */
+.card {
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+}
+
+.card-outline.card-primary {
+    border-top: 3px solid #0d6efd !important;
+}

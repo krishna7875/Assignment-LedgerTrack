@@ -1,0 +1,11 @@
+# Ignore Antigravity Instructions
+ANTIGRAVITY_INSTRUCTIONS.md
+
+# IDE & System Files
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Logs and temp files
+*.log
