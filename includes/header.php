@@ -19,6 +19,9 @@ require_once __DIR__ . '/../config/auth.php';
     
     <title><?php echo isset($pageTitle) ? htmlspecialchars($pageTitle) . " | " . APP_NAME : APP_NAME; ?></title>
 
+    <!-- Favicon Icon -->
+    <link rel="icon" type="image/png" href="<?php echo BASE_URL; ?>assets/images/favicon.png">
+
     <!-- Google Font: Source Sans 3 -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+3:300,400,400i,700&display=fallback">
     <!-- Font Awesome Icons -->
