@@ -43,3 +43,21 @@ body {
 .card-outline.card-primary {
     border-top: 3px solid #0d6efd !important;
 }
+
+/* Compact DataTables - make text smaller and keep rows strictly on one line */
+.dataTables_wrapper table.dataTable {
+    font-size: 0.85rem !important;
+}
+
+.dataTables_wrapper table.dataTable th,
+.dataTables_wrapper table.dataTable td {
+    padding: 0.5rem 0.6rem !important;
+    vertical-align: middle !important;
+    white-space: nowrap !important;
+}
+
+.dataTables_wrapper table.dataTable td {
+    max-width: 250px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
